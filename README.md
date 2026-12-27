@@ -62,6 +62,15 @@ Paste your key inside **Settings → Gemini AI Chat → Fallback API key**.
 - Manual backups: `%LOCALAPPDATA%\MIZU\mizu_backup_YYYYMMDD_HHMMSS.db`
 - Settings: `%LOCALAPPDATA%\MIZU\settings.json`
 
+## Screenshots
+
+- [Dashboard](docs/screenshots/Screenshot_2026-12-27_203048.png)
+- [Character with desktop background](docs/screenshots/Screenshot_2026-12-27_203131.png)
+- [Quick chat open](docs/screenshots/Screenshot_2026-12-27_203238.png)
+- [Quick chat and desktop view](docs/screenshots/Screenshot_2026-12-27_203146.png)
+- [Voice/listening state](docs/screenshots/Screenshot_2026-12-27_203206.png)
+- [Active chat response](docs/screenshots/Screenshot_2026-12-27_203216.png)
+
 ## Privacy & Medical Notes
 
 - Reminders, alarms, countdowns, birthdays, and Period Care stay 100% local in SQLite.
