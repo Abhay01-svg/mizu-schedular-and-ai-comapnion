@@ -1,0 +1,25 @@
+MIZU Phase 1 — Build 05
+
+Independent project built from Build04 (Build03 and Build04 untouched).
+
+Build04 features retained:
+- Local SQLite database schema (100% Build03/Build04 compatible)
+- One-time and repeating interval reminders with Done / Snooze / Dismiss
+- Floating always-on-top transparent 2D anime MIZU character
+- Offline Windows SAPI5 pyttsx3 worker-thread voice service
+- Period Care local cycle tracking, dual prediction, flexible daily pad times, advance alerts, and user-confirmed period end
+- Windows system-tray controls
+
+Build05 additions & fixes:
+- Pastel blue + white sidebar dashboard UI (5 pages: Dashboard, Reminders, Period Care, Character, Settings)
+- Full reminder editing, repeat schedule presets, search, Active/Completed/All filters, and quick actions
+- Period Care interactive QCalendarWidget view with logged/predicted/advance highlights and cycle history table
+- Fixed missing PeriodCareManager.start_period(selected_date) bug from Build04
+- Draggable floating character with position presets, saved coordinates, animation/always-on-top toggles, and idle mode
+- Local offline companion text + voice chat (core/companion.py)
+- Pre-Build05 automatic SQLite backup (mizu_pre_build05_backup.db) + manual backup button
+- Modular architecture (core/config.py, core/companion.py, ui/theme.py, ui/*_page.py)
+
+Validation notes:
+- Automated syntax check (compileall) and unit tests executed in Linux build container.
+- PySide6 GUI rendering, Windows SAPI5 voice playback, tray integration, and RAM usage (<300 MB target) require final runtime verification on Windows 10/11 with Python 3.12.
